@@ -10,7 +10,7 @@ The MFILES directory contains the core functions of this code. The scripts-KoppE
 
 We recommend using these scripts as a template for other applications.   The master script for these applications is runAnalyzeCESL, which calls various subsidiary scripts. Particularly attention should be paid to runSetupHoloceneCovariance, which defines the covariance functions with characterize the different priors, including the hyperparameter bounds used by the optimization code. 
 
-# Further reading on underlying methods
+## Further reading on underlying methods
 
 * [Rasmussen C, Williams C (2006) Gaussian Processes for Machine Learning (MIT Press, Cambridge, MA).](http://www.gaussianprocess.org/gpml/)
 * [McHutchon A, Rasmussen C (2011) Gaussian process training with input noise.
