@@ -6,7 +6,7 @@ CESL-STEHM-GP is intended to be used to generate Gaussian process-based, spatio-
 
 This code requires MATLAB with the Statistics, Optimization, and Global Optimization Toolboxes. It is known to run with MATLAB 2015b.
 
-The MFILES directory contains the core functions of this code. The scripts-skeleton directory contains a skeletal set of scripts. (See scripts-KoppEtAl2016 for a real example, as used in Kopp et al., 2016).
+The MFILES directory contains the core functions of this code. The scripts-skeleton directory contains a skeletal set of scripts. (See [scripts-KoppEtAl2016](../scripts-KoppEtAl2016) for a real example, as used in Kopp et al., 2016).
 
 The master script for these applications is runAnalyzeCESL, which calls various subsidiary scripts. Particular attention should be paid to runSetupCESLCovariance, which defines the covariance functions with characterize the different priors, including the hyperparameter bounds used by the optimization code. runImportCESLDataSets, which imports the data file into a data structure, will also require some attention.
 
